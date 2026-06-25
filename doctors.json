@@ -1,0 +1,27 @@
+{
+    "Dr Sharma": {
+        "specialization": "Cardiologist",
+        "available_slots": [
+            "10:00 AM",
+            "11:00 AM",
+            "03:00 PM"
+        ]
+    },
+
+    "Dr Patel": {
+        "specialization": "General Physician",
+        "available_slots": [
+            "09:00 AM",
+            "01:00 PM",
+            "04:00 PM"
+        ]
+    },
+
+    "Dr Verma": {
+        "specialization": "Dermatologist",
+        "available_slots": [
+            "10:30 AM",
+            "02:00 PM"
+        ]
+    }
+} 
