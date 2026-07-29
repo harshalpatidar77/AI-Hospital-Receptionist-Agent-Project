@@ -16,9 +16,10 @@ The assistant helps patients with registration, doctor availability, appointment
 - Natural Language Interaction
 - Lightweight & Easy to Deploy
 
+
 ## Project Structure
 
-'''
+```
 AI-Hospital-Receptionist-Agent/
 │
 ├── app.py
@@ -40,8 +41,11 @@ AI-Hospital-Receptionist-Agent/
 │   ├── helper.py
 │   └── validator.py
 │
-└── README.md 
-'''
+└── README.md
+```
+
+---
+
 
 
 ## Tech Stack
@@ -84,6 +88,34 @@ Database - JSON
 - Answer common hospital-related questions
 - General hospital assistance
 - Basic patient guidance
+
+
+## Workflow
+
+```
+            User Query
+                 │
+                 ▼
+      LLM Intent Classifier
+                 │
+     ┌───────────┼────────────┐
+     │           │            │
+     ▼           ▼            ▼
+Patient      Doctor      Appointment
+Registration Availability   Booking
+     │           │            │
+     └───────────┼────────────┘
+                 │
+                 ▼
+          JSON Database
+                 │
+                 ▼
+          Response to User
+```
+
+---
+
+
 
 
 ## JSON Database
@@ -153,28 +185,6 @@ Stores:
 - What services are available?
 
 
-# Workflow
-
-'''
-            User Query
-                 │
-                 ▼
-      LLM Intent Classifier
-                 │
-     ┌───────────┼────────────┐
-     │           │            │
-     ▼           ▼            ▼
-Patient      Doctor      Appointment
-Registration Availability   Booking
-     │           │            │
-     └───────────┼────────────┘
-                 │
-                 ▼
-          JSON Database
-                 │
-                 ▼
-          Response to User
-'''
 
 
 # Use Cases
