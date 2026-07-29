@@ -18,6 +18,7 @@ The assistant helps patients with registration, doctor availability, appointment
 
 ## Project Structure
 
+
 AI-Hospital-Receptionist-Agent/
 │
 ├── app.py
