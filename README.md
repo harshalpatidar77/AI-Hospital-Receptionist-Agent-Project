@@ -18,7 +18,7 @@ The assistant helps patients with registration, doctor availability, appointment
 
 ## Project Structure
 
-
+'''
 AI-Hospital-Receptionist-Agent/
 │
 ├── app.py
@@ -41,6 +41,7 @@ AI-Hospital-Receptionist-Agent/
 │   └── validator.py
 │
 └── README.md 
+'''
 
 
 ## Tech Stack
@@ -154,7 +155,7 @@ Stores:
 
 # Workflow
 
-
+'''
             User Query
                  │
                  ▼
@@ -173,6 +174,7 @@ Registration Availability   Booking
                  │
                  ▼
           Response to User
+'''
 
 
 # Use Cases
